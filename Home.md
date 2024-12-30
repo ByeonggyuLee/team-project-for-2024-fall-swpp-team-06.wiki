@@ -12,4 +12,4 @@ Members:
 # 프로젝트 문서
 
 * [최초 프로젝트 제안서](https://github.com/ByeonggyuLee/team-project-for-2024-fall-swpp-team-06/wiki/1.-최초-프로젝트-제안서)
-* [상세 프로젝트 제안서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-06/wiki/2.-상세-프로젝트-제안서)
+* [상세 프로젝트 제안서](https://github.com/ByeonggyuLee/team-project-for-2024-fall-swpp-team-06/wiki/2.-상세-프로젝트-제안서)
